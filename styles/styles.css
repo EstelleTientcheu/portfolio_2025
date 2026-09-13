@@ -857,7 +857,7 @@ ul {
 
 .experience-flag.left {
     float: left;
-    text-align: right;
+    text-align: left;
     padding-right: 4rem;
 }
 
